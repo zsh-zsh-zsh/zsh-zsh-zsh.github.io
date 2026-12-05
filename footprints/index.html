@@ -1458,11 +1458,11 @@ footer {
 .foot-dot-wrap { background: none; border: 0; }
 .foot-dot {
   display: block;
-  width: 11px;
-  height: 11px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
   background: var(--c);
-  box-shadow: 0 0 0 2.5px rgba(23, 17, 44, 0.94), 0 2px 7px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 0 0 1.5px rgba(23, 17, 44, 0.94), 0 1px 4px rgba(0, 0, 0, 0.55);
 }
 
 @media (min-width: 1021px) {
@@ -1577,6 +1577,7 @@ html[lang="en"] .section-head h2 { letter-spacing: 0.02em; }
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  background-color: #17112c;
 }
 .chart-card.is-fullscreen .timeline-wrap,
 .chart-card:fullscreen .timeline-wrap,
@@ -1607,6 +1608,7 @@ html[lang="en"] .section-head h2 { letter-spacing: 0.02em; }
   margin: 0;
   border-radius: 0;
   z-index: 9999;
+  background-color: #17112c;
 }
 .map-card.is-fullscreen #map,
 .map-card:fullscreen #map,
@@ -2588,9 +2590,9 @@ window.FOOTPRINT_SHARE_SIMPLE = true;
     return L.divIcon({
       className: "foot-dot-wrap",
       html: '<span class="foot-dot" style="--c:' + ACADEMIC + '"></span>',
-      iconSize: [14, 14],
-      iconAnchor: [7, 7],
-      popupAnchor: [0, -8]
+      iconSize: [8, 8],
+      iconAnchor: [4, 4],
+      popupAnchor: [0, -6]
     });
   }
 
