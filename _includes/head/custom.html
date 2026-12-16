@@ -36,4 +36,48 @@
 </script>
 <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
 
+<script>
+  (function () {
+    {% unless page.lang_switch %}return;{% endunless %}
+    var KEY = "home-lang";
+    var root = document.documentElement;
+    var lang = "en";
+    try {
+      var query = new URLSearchParams(window.location.search).get("lang");
+      if (query === "en" || query === "zh") {
+        lang = query;
+        localStorage.setItem(KEY, lang);
+      } else {
+        var saved = localStorage.getItem(KEY);
+        if (saved === "en" || saved === "zh") lang = saved;
+      }
+    } catch (e) {}
+    root.setAttribute("data-lang", lang);
+    root.lang = lang === "zh" ? "zh-CN" : "en";
+
+    document.addEventListener("DOMContentLoaded", function () {
+      var buttons = document.querySelectorAll("[data-lang-btn]");
+      if (!buttons.length) return;
+
+      var apply = function (next) {
+        root.setAttribute("data-lang", next);
+        root.lang = next === "zh" ? "zh-CN" : "en";
+        Array.prototype.forEach.call(buttons, function (btn) {
+          btn.setAttribute("aria-pressed", btn.getAttribute("data-lang-btn") === next ? "true" : "false");
+        });
+      };
+
+      Array.prototype.forEach.call(buttons, function (btn) {
+        btn.addEventListener("click", function () {
+          var next = btn.getAttribute("data-lang-btn");
+          apply(next);
+          try { localStorage.setItem(KEY, next); } catch (e) {}
+        });
+      });
+
+      apply(lang);
+    });
+  })();
+</script>
+
 <!-- end custom head snippets -->

@@ -551,3 +551,53 @@ select {
   .page__content .poem-title { font-size: 1.18em; }
   .page__content .poem-body { font-size: 1em; line-height: 2; }
 }
+
+/* ---------- 首页语言切换 / homepage language switch ---------- */
+.lang-switch {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.4em;
+  margin: 0 0 1.1em;
+}
+
+.lang-switch__btn {
+  appearance: none;
+  font: inherit;
+  font-size: 0.88em;
+  line-height: 1.4;
+  letter-spacing: 0.03em;
+  padding: 0.28em 0.9em;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 90, 0.45);
+  background: rgba(212, 175, 90, 0.08);
+  color: #e8c47c;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.lang-switch__btn:hover {
+  background: rgba(212, 175, 90, 0.2);
+  border-color: var(--gold-bright);
+  color: var(--gold-bright);
+}
+
+.lang-switch__btn[aria-pressed="true"] {
+  background: rgba(212, 175, 90, 0.3);
+  border-color: var(--gold-bright);
+  color: #fff3d6;
+  font-weight: 600;
+}
+
+.lang-switch__btn:focus-visible {
+  outline: 2px solid var(--gold-bright);
+  outline-offset: 2px;
+}
+
+html[data-lang="en"] .lang-zh,
+html[data-lang="zh"] .lang-en {
+  display: none !important;
+}
+
+.no-js .lang-switch {
+  display: none;
+}
