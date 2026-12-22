@@ -80,4 +80,22 @@
   })();
 </script>
 
+<script>
+  (function () {
+    var root = document.documentElement, ticking = false;
+    function update() {
+      var max = Math.max(1, root.scrollHeight - window.innerHeight);
+      var p = Math.min(1, Math.max(0, window.scrollY / max));
+      root.style.setProperty("--strata-shift", ((p - 0.5) * 90).toFixed(1) + "px");
+      ticking = false;
+    }
+    window.addEventListener("scroll", function () {
+      if (!ticking) { requestAnimationFrame(update); ticking = true; }
+    }, { passive: true });
+    window.addEventListener("resize", update);
+    window.addEventListener("load", update);
+    update();
+  })();
+</script>
+
 <!-- end custom head snippets -->

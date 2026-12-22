@@ -33,7 +33,7 @@ body {
   background-repeat: no-repeat;
   background-attachment: fixed;
   background-size: auto, auto, cover, auto;
-  background-position: center, center, center center, center;
+  background-position: center, center, center calc(50% + var(--strata-shift, 0px)), center;
 }
 
 body.overflow--hidden {
