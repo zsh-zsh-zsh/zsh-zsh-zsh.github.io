@@ -17,7 +17,7 @@
   --text-dim: #a99fc0;
 }
 
-/* ---------- page background: deep purple + gold hairlines ---------- */
+/* ---------- page background: deep purple + minimal tech strata plate ---------- */
 html,
 body {
   background-color: var(--bg-deep) !important;
@@ -26,14 +26,14 @@ body {
 body {
   color: var(--text) !important;
   background-image:
-    repeating-linear-gradient(90deg, rgba(212, 175, 90, 0.055) 0 1px, transparent 1px 160px),
-    repeating-linear-gradient(0deg, rgba(212, 175, 90, 0.035) 0 1px, transparent 1px 160px),
-    radial-gradient(1100px 720px at 12% -8%, rgba(126, 78, 196, 0.32), transparent 68%),
-    radial-gradient(900px 620px at 100% 0%, rgba(84, 44, 150, 0.24), transparent 70%),
+    radial-gradient(1100px 720px at 12% -8%, rgba(126, 78, 196, 0.30), transparent 68%),
+    radial-gradient(900px 620px at 100% 0%, rgba(84, 44, 150, 0.22), transparent 70%),
+    url("../images/strata-bg.svg"),
     linear-gradient(180deg, #150e26 0%, #1a1130 45%, #120c1f 100%);
-  background-repeat: repeat, repeat, no-repeat, no-repeat, no-repeat;
-  background-attachment: fixed, fixed, fixed, fixed, fixed;
-  background-size: auto, auto, auto, auto, auto;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: auto, auto, cover, auto;
+  background-position: center, center, center center, center;
 }
 
 body.overflow--hidden {
@@ -157,7 +157,7 @@ body.overflow--hidden {
 }
 
 .page__inner-wrap {
-  background: rgba(27, 18, 50, 0.72);
+  background: rgba(24, 16, 44, 0.95);
   border: 1px solid rgba(212, 175, 90, 0.2);
   border-radius: 16px;
   box-shadow: 0 18px 46px rgba(0, 0, 0, 0.35);
@@ -251,7 +251,7 @@ blockquote {
 
 /* archive-style layouts (Publications, Projects, Meetings, Other) get the same surface */
 .archive {
-  background: rgba(27, 18, 50, 0.72);
+  background: rgba(24, 16, 44, 0.95);
   border: 1px solid rgba(212, 175, 90, 0.2);
   border-radius: 16px;
   box-shadow: 0 18px 46px rgba(0, 0, 0, 0.35);
@@ -278,7 +278,7 @@ blockquote {
 
 /* ---------- sidebar author card ---------- */
 .sidebar {
-  background: rgba(30, 21, 52, 0.66);
+  background: rgba(28, 19, 48, 0.93);
   border: 1px solid rgba(212, 175, 90, 0.26);
   border-radius: 16px;
   box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
