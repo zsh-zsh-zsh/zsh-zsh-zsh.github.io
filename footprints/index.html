@@ -837,6 +837,15 @@ a:hover { text-decoration: underline; }
   background-repeat: no-repeat;
 }
 
+@media (min-width: 721px) {
+  .hero {
+    display: flex;
+    align-items: center;
+    min-height: clamp(480px, 42.2vw, 900px);
+    padding: 70px 0 58px;
+  }
+}
+
 /* 底部一条金色地层线 */
 .hero::after {
   content: "";
@@ -3271,7 +3280,7 @@ window.FOOTPRINT_SHARE_SIMPLE = true;
 
   function setLang(next) {
     lang = next === "en" ? "en" : "zh";
-    try { localStorage.setItem("footprint-lang", lang); } catch (e) { /* ignore */ }
+    try { localStorage.setItem("footprint-lang-v2", lang); } catch (e) { /* ignore */ }
     applyLang();
     if (P) renderResearch();
     if (map) {
@@ -3395,7 +3404,7 @@ window.FOOTPRINT_SHARE_SIMPLE = true;
   /* ---------------- 启动 ---------------- */
   function boot() {
     try {
-      var saved = localStorage.getItem("footprint-lang");
+      var saved = localStorage.getItem("footprint-lang-v2");
       if (saved === "en" || saved === "zh") lang = saved;
     } catch (e) { /* ignore */ }
 
