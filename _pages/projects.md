@@ -16,7 +16,7 @@ author_profile: true
       <span class="panel__kicker">Projects · 主持 · 01</span>
       <h2 class="panel__title">Paleobiogeography and Paleoecology</h2>
     </div>
-    <span class="panel__count">1 项</span>
+    <span class="panel__count">1 project</span>
   </header>
   <div class="proj-list">
     <div class="proj-node">
@@ -38,9 +38,9 @@ author_profile: true
     <span class="panel__emblem"><img src="/assets/images/icons/proj-quant.svg" width="44" height="44" alt="" aria-hidden="true"></span>
     <div class="panel__head-text">
       <span class="panel__kicker">Projects · 主持 · 02</span>
-      <h2 class="panel__title">Quantitative Stratigraphy and Geological Timeline</h2>
+      <h2 class="panel__title">Paleobiodiversity and geological timeline</h2>
     </div>
-    <span class="panel__count">2 项</span>
+    <span class="panel__count">2 projects</span>
   </header>
   <div class="proj-list">
     <div class="proj-node">
@@ -75,7 +75,7 @@ author_profile: true
       <span class="panel__kicker">Projects · 主持 · 03</span>
       <h2 class="panel__title">Other</h2>
     </div>
-    <span class="panel__count">2 项</span>
+    <span class="panel__count">2 projects</span>
   </header>
   <div class="proj-list">
     <div class="proj-node">
@@ -106,7 +106,7 @@ author_profile: true
       <span class="panel__kicker">Projects · 参与</span>
       <h2 class="panel__title">Collaborative projects <span class="panel__zh">参与的项目</span></h2>
     </div>
-    <span class="panel__count">3 项 · 2 课题</span>
+    <span class="panel__count">3 projects · 2 subprojects</span>
   </header>
   <div class="proj-list">
     <div class="proj-node">

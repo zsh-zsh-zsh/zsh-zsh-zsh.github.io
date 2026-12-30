@@ -15,7 +15,7 @@ author_profile: true
       <span class="panel__kicker">Other · 01</span>
       <h2 class="panel__title">Honors and awards <span class="panel__zh">获得荣誉</span></h2>
     </div>
-    <span class="panel__count">4 项</span>
+    <span class="panel__count">4 awards</span>
   </header>
   <ul class="honor-list">
     <li class="honor-item">
@@ -46,7 +46,7 @@ author_profile: true
       <span class="panel__kicker">Other · 02</span>
       <h2 class="panel__title">Media coverage <span class="panel__zh">相关报道</span></h2>
     </div>
-    <span class="panel__count">8 条</span>
+    <span class="panel__count">8 reports</span>
   </header>
   <ul class="link-list">
     <li class="link-item">
@@ -117,7 +117,7 @@ author_profile: true
       <span class="panel__kicker">Other · 03</span>
       <h2 class="panel__title">Popular science articles <span class="panel__zh">科普文章</span></h2>
     </div>
-    <span class="panel__count">6 篇</span>
+    <span class="panel__count">6 articles</span>
   </header>
   <ul class="link-list">
     <li class="link-item">
@@ -167,7 +167,7 @@ author_profile: true
       <span class="panel__kicker">Other · 04</span>
       <h2 class="panel__title">Writing <span class="panel__zh">文字创作</span></h2>
     </div>
-    <span class="panel__count">1 项</span>
+    <span class="panel__count">1 item</span>
   </header>
   <ul class="link-list">
     <li class="link-item">
@@ -186,7 +186,7 @@ author_profile: true
       <span class="panel__kicker">Other · 05</span>
       <h2 class="panel__title">Useful links <span class="panel__zh">相关链接</span></h2>
     </div>
-    <span class="panel__count">11 个</span>
+    <span class="panel__count">11 links</span>
   </header>
   <ul class="fav-list">
     <li class="fav-item">

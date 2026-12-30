@@ -14,7 +14,7 @@ author_profile: true
       <span class="panel__kicker">Meetings · 01</span>
       <h2 class="panel__title">International conferences</h2>
     </div>
-    <span class="panel__count">5 场</span>
+    <span class="panel__count">5 talks</span>
   </header>
   <ol class="talk-list">
     <li class="talk-item">
@@ -62,7 +62,7 @@ author_profile: true
       <span class="panel__kicker">Meetings · 02</span>
       <h2 class="panel__title">Domestic conferences</h2>
     </div>
-    <span class="panel__count">8 场</span>
+    <span class="panel__count">8 talks</span>
   </header>
   <ol class="talk-list">
     <li class="talk-item">

@@ -18,7 +18,7 @@ author_profile: true
       <span class="panel__kicker">Publications · 01</span>
       <h2 class="panel__title">Paleobiodiversity and geological timeline</h2>
     </div>
-    <span class="panel__count">8 条</span>
+    <span class="panel__count">8 entries</span>
   </header>
   <ol class="pub-list">
         <li class="pub-item">
@@ -77,7 +77,7 @@ author_profile: true
       <span class="panel__kicker">Publications · 02</span>
       <h2 class="panel__title">Paleoecology and paleobiogeography</h2>
     </div>
-    <span class="panel__count">4 条</span>
+    <span class="panel__count">4 entries</span>
   </header>
   <ol class="pub-list">
         <li class="pub-item">
@@ -114,7 +114,7 @@ author_profile: true
       <span class="panel__kicker">Publications · 03</span>
       <h2 class="panel__title">Stratigraphy</h2>
     </div>
-    <span class="panel__count">5 条</span>
+    <span class="panel__count">5 entries</span>
   </header>
   <ol class="pub-list">
         <li class="pub-item">
@@ -152,7 +152,7 @@ author_profile: true
       <span class="panel__kicker">Publications · 04</span>
       <h2 class="panel__title">Other</h2>
     </div>
-    <span class="panel__count">2 条</span>
+    <span class="panel__count">2 entries</span>
   </header>
   <ol class="pub-list">
         <li class="pub-item">
