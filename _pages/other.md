@@ -59,7 +59,7 @@ author_profile: true
     <li class="link-item">
       <span class="item-icon"><img src="/assets/images/icons/mini-news.svg" width="20" height="20" alt="" aria-hidden="true"></span>
       <div class="link-main">
-        <a class="link-title" href="https://app.xinhuanet.com/news/article.html?articleId=20261102e5502c2b845b4119918534702ec1526e&amp;share_device_token=8161AC1D-D8C5-462E-831F-18338499EC55&amp;share_time=1793622028092&amp;share_type=1&amp;timestamp=4526">乌镇Talk·开源青年说 | 张书涵：地球科学基础模型帮助梳理46亿年地质记录</a>
+        <a class="link-title" href="https://app.xinhuanet.com/news/article.html?articleId=20261102e5502c2b845b4119918534702ec1526e">乌镇Talk·开源青年说 | 张书涵：地球科学基础模型帮助梳理46亿年地质记录</a>
         <span class="link-source">新华网</span>
       </div>
     </li>
