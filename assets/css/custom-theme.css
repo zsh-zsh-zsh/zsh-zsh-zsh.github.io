@@ -678,6 +678,13 @@ html[data-lang="zh"] .lang-en {
   --accent-glow: rgba(142, 197, 238, 0.08);
 }
 
+.panel--rose {
+  --accent: #f0a6c8;
+  --accent-soft: rgba(240, 166, 200, 0.12);
+  --accent-line: rgba(240, 166, 200, 0.34);
+  --accent-glow: rgba(240, 166, 200, 0.08);
+}
+
 .panel--proj-join {
   border-style: dashed;
 }

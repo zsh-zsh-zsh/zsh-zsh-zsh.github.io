@@ -179,11 +179,31 @@ author_profile: true
   </ul>
 </section>
 
+<section class="panel panel--rose panel--other" id="tools">
+  <header class="panel__head">
+    <span class="panel__emblem"><img src="/assets/images/icons/other-tools.svg" width="44" height="44" alt="" aria-hidden="true"></span>
+    <div class="panel__head-text">
+      <span class="panel__kicker">Other · 05</span>
+      <h2 class="panel__title">Tools and explorers <span class="panel__zh">学科工具与查询</span></h2>
+    </div>
+    <span class="panel__count">1 tool</span>
+  </header>
+  <ul class="link-list">
+    <li class="link-item">
+      <span class="item-icon"><img src="/assets/images/icons/mini-tool.svg" width="20" height="20" alt="" aria-hidden="true"></span>
+      <div class="link-main">
+        <a class="link-title" href="/ics/">ICS International Chronostratigraphic Chart <span class="link-alt">国际年代地层表交互探索</span></a>
+        <span class="link-source">Interactive explorer</span>
+      </div>
+    </li>
+  </ul>
+</section>
+
 <section class="panel panel--sky panel--other" id="links">
   <header class="panel__head">
     <span class="panel__emblem"><img src="/assets/images/icons/other-links.svg" width="44" height="44" alt="" aria-hidden="true"></span>
     <div class="panel__head-text">
-      <span class="panel__kicker">Other · 05</span>
+      <span class="panel__kicker">Other · 06</span>
       <h2 class="panel__title">Useful links <span class="panel__zh">相关链接</span></h2>
     </div>
     <span class="panel__count">11 links</span>
