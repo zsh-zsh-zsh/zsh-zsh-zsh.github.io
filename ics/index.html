@@ -705,7 +705,7 @@ function render() {
     rects.push('<rect class="' + cls + '" data-code="' + esc(un.code) + '" x="' + rd(x0) + '" y="' + rd(yT) + '" width="' + rd(Math.max(cw, 0.6)) + '" height="' + rd(Math.max(h, 0.6)) + '" rx="1.5" fill="' + esc(un.color) + '"></rect>');
     // Periods holding Sub-Periods keep their label in the open left part of the column
     const style = isSub ? SUB_PERIOD : ln;
-    const labX0 = isSub ? x0 : (subParents[un.code] ? ln.x : ln.x + subW);
+    const labX0 = isSub ? x0 : ln.x;
     const labW = isSub ? cw : (subParents[un.code] ? ln.pw - subW : ln.pw);
     const visT = Math.max(yT, HEADER), visB = Math.min(yB, HEADER + plotH);
     const lab = fitLabel(un, style, labW - 6, visB - visT - 3);
