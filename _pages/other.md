@@ -192,7 +192,7 @@ author_profile: true
     <li class="link-item">
       <span class="item-icon"><img src="/assets/images/icons/mini-tool.svg" width="20" height="20" alt="" aria-hidden="true"></span>
       <div class="link-main">
-        <a class="link-title" href="/ics/">ICS International Chronostratigraphic Chart <span class="link-alt">国际年代地层表交互探索</span></a>
+        <a class="link-title" href="/ics_icc/">ICS International Chronostratigraphic Chart <span class="link-alt">国际年代地层表交互探索</span></a>
         <span class="link-source">Interactive explorer</span>
       </div>
     </li>
