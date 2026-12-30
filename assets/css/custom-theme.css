@@ -1052,6 +1052,12 @@ html[data-lang="zh"] .lang-en {
   color: #f6c79e !important;
 }
 
+.archive .tag--role-named {
+  border-color: rgba(127, 214, 191, 0.46);
+  background: rgba(127, 214, 191, 0.13);
+  color: #b8f3e3 !important;
+}
+
 .archive .tag--id {
   font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
   font-size: 0.69em;
@@ -1891,6 +1897,18 @@ html[data-lang="zh"] .lang-en {
   border-color: rgba(212, 175, 90, 0.5);
   background: rgba(212, 175, 90, 0.16);
   color: #f6d996 !important;
+}
+
+.home .home-role--contributor {
+  border-color: rgba(236, 171, 115, 0.46);
+  background: rgba(236, 171, 115, 0.13);
+  color: #f6c79e !important;
+}
+
+.home .home-role--named {
+  border-color: rgba(127, 214, 191, 0.46);
+  background: rgba(127, 214, 191, 0.13);
+  color: #b8f3e3 !important;
 }
 
 .home .home-proj__meta {
