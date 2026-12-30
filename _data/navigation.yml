@@ -6,32 +6,32 @@ main:
   - title: "Projects"
     url: /projects/
 
-  - title: "Foot Prints"
-    url: /footprints/
-    
 #  - title: "Talks"
-#    url: /talks/    
+#    url: /talks/
 
   - title: "Meetings"
-    url: /meetings/  
+    url: /meetings/
 
 #  - title: "Teaching"
-#    url: /teaching/    
-    
+#    url: /teaching/
+
 #  - title: "Portfolio"
 #    url: /portfolio/
-        
+
 #  - title: "Blog Posts"
 #    url: /year-archive/
-    
+
 #  - title: "CV"
 #    url: /cv/
-    
+
 #  - title: "Guide"
 #    url: /markdown/
 
 #  - title: "Event"
-#    url: /event/ 
+#    url: /event/
 
   - title: "Other"
     url: /other/
+
+  - title: "Foot Prints"
+    url: /footprints/
