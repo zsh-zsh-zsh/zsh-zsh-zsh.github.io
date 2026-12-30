@@ -18,19 +18,21 @@ Honors and awards 获得荣誉
 Reports about me 相关报道
 ======
 
-[乌镇Talk·开源青年说 \| 张书涵：地球科学基础模型帮助梳理46亿年地质记录](https://app.xinhuanet.com/news/article.html?articleId=20261102e5502c2b845b4119918534702ec1526e&share_device_token=8161AC1D-D8C5-462E-831F-18338499EC55&share_time=1793622028092&share_type=1&timestamp=4526)
+[浙江加快推动人工智能赋能千行百业——从乌镇窗口看科技创新](https://data.people.com.cn/rmrb/20261110/6/579dfb48dfb7458cb4caecb3d2130a99)（人民日报）
 
-[变冷促繁荣，变暖致灭绝：科学家用“时间显微镜”揭示3亿年前后海洋生物的生死启示](https://sciencesources.eurekalert.org/news-releases/1087934?language=chinese)
+[乌镇Talk·开源青年说 \| 张书涵：地球科学基础模型帮助梳理46亿年地质记录](https://app.xinhuanet.com/news/article.html?articleId=20261102e5502c2b845b4119918534702ec1526e&share_device_token=8161AC1D-D8C5-462E-831F-18338499EC55&share_time=1793622028092&share_type=1&timestamp=4526)（新华网）
 
-[国奖学生风采展：地球科学与工程学院2021级直博生张书涵](https://mp.weixin.qq.com/s/vUZOSGZobgL3Wetd_SXUHg)
+[变冷促繁荣，变暖致灭绝：科学家用“时间显微镜”揭示3亿年前后海洋生物的生死启示](https://sciencesources.eurekalert.org/news-releases/1087934?language=chinese)（EurekAlert!）
 
-[石炭纪至三叠纪全球生物多样性纬向分布模式通过大数据研究取得新进展](https://es.nju.edu.cn/e5/07/c22449a582919/page.htm)
+[国奖学生风采展：地球科学与工程学院2021级直博生张书涵](https://mp.weixin.qq.com/s/vUZOSGZobgL3Wetd_SXUHg)（微信公众号：南大地科研究生会）
 
-[今天，南京大学地质学科迎来百年华诞！](https://mp.weixin.qq.com/s/WGFOBFDSIL6sAdB7EYq3hA)
+[石炭纪至三叠纪全球生物多样性纬向分布模式通过大数据研究取得新进展](https://es.nju.edu.cn/e5/07/c22449a582919/page.htm)（南京大学地球科学与工程学院官网）
 
-[“走遍世界”，南大地质学长带你筑梦科研](https://baijiahao.baidu.com/s?id=1694387184169767697&wfr=spider&for=pc)
+[今天，南京大学地质学科迎来百年华诞！](https://mp.weixin.qq.com/s/WGFOBFDSIL6sAdB7EYq3hA)（微信公众号：南京大学）
 
-[地青春-张书涵：吾侪心事，古今长在，高山流水](https://mp.weixin.qq.com/s/lQcNkXDggPKeZz5mRBdzSg)
+[“走遍世界”，南大地质学长带你筑梦科研](https://baijiahao.baidu.com/s?id=1694387184169767697&wfr=spider&for=pc)（百家号：南大招生小蓝鲸）
+
+[地青春-张书涵：吾侪心事，古今长在，高山流水](https://mp.weixin.qq.com/s/lQcNkXDggPKeZz5mRBdzSg)（微信公众号：南大地科）
 
 <br>
 

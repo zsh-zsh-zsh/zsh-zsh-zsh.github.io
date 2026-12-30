@@ -23,6 +23,7 @@ Other
 ------
 
 * Postdoctoral Fellowship Program of CPSF under Grant Number GZB20260105, 2026 国家资助博士后研究人员计划B (主持)
+* Yuxiu Young Scholars Program of Nanjing University, 2026 南京大学 (主持)
 
 <br>
 

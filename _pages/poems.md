@@ -10,6 +10,18 @@ author_profile: true
 <p class="poem-back"><a href="/other/">← 返回 Other</a></p>
 
 <section class="poem">
+  <h3 class="poem-title">再访牛津</h3>
+  <p class="poem-year">2026</p>
+  <p class="poem-body">江海三年客，天涯归故人。<br>楼阁惊岁晚，风物感离群。<br>卷稿说前事，举杯量寸旬。<br>旧游当日路，无处不堪寻。</p>
+</section>
+
+<section class="poem">
+  <h3 class="poem-title">偶见本科毕业横幅提句改旧日残篇成诗</h3>
+  <p class="poem-year">2026</p>
+  <p class="poem-body">侠气峥嵘盖九州，一生长耻为身谋。<br>芒鞋已许烂柯愿，沧浪无濯绕指柔。<br>弹剑欻然歌旧志，击楫慷慨誓中流。<br>算来多少英雄气，何事当年不见收。</p>
+</section>
+
+<section class="poem">
   <h3 class="poem-title">欧洲圣诞节回忆</h3>
   <p class="poem-year">2026</p>
   <p class="poem-body">一岁辞来又近冬，佳节不与四时同。<br>平河漫漫浮朝日，古堡悠悠送晚钟。<br>美酒盈杯歌远路，华灯尽夜染苍穹。<br>人生谁道如流水，此地莱茵不向东。</p>
