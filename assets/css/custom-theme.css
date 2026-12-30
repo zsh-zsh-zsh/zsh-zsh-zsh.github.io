@@ -1384,6 +1384,13 @@ html[data-lang="zh"] .lang-en {
 }
 
 /* ---------- homepage: editorial deep-time layout ---------- */
+@media (min-width: 57.8125em) {
+  .page--home {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
 .page--home .page__inner-wrap {
   background: transparent;
   border: 0;
