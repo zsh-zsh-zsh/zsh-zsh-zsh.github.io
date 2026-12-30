@@ -19,13 +19,13 @@ redirect_from:
 
 <div class="lang-en" markdown="1">
 
-Hi, I'm **Shuhan Zhang**, a postdoctoral researcher in palaeontology and stratigraphy at the School of Earth Sciences and Engineering, Nanjing University, working with Prof. Shuzhong Shen. My research interests include the spatial and temporal patterns of macroevolution in deep time, quantitative stratigraphy and data analysis methods in palaeobiology, and applications of artificial intelligence and big data in palaeontology. In particular, I study how marine biodiversity, biogeographic patterns and evolutionary rates responded to icehouse and greenhouse climate transitions.
+Hi, I'm **Shuhan Zhang**, a postdoctoral researcher in paleontology and stratigraphy at the School of Earth Sciences and Engineering, Nanjing University, working with Prof. Shuzhong Shen. My research interests include the spatial and temporal patterns of macroevolution in deep time, quantitative stratigraphy and data analysis methods in paleobiology, and applications of artificial intelligence and big data in paleontology. In particular, I study how marine biodiversity, biogeographic patterns and evolutionary rates responded to icehouse and greenhouse climate transitions.
 
 I received my BSc and PhD in geology from Nanjing University. I have published 19 papers, 7 of them as first or corresponding author, in journals including Science Advances, Geology, Global and Planetary Change, Palaeogeography, Palaeoclimatology, Palaeoecology and Chinese Science Bulletin. I have also contributed to papers in Science, Earth-Science Reviews and Episodes. I am the principal investigator of an NSFC Young Scientists Fund project (Category C, 2027 to 2029) and of an NSFC Young Student Basic Research Program project for PhD candidates (2024 to 2025). I also took part in a PhD project of the Subcommission on Permian Stratigraphy, International Commission on Stratigraphy (2024). In 2026 I was selected for the Postdoctoral Fellowship Program of CPSF (Grade B).
 
-I have been a visiting researcher at the University of Oxford (2023) and at Friedrich-Alexander-Universität Erlangen-Nürnberg (2024 to 2025). I have received the National Scholarship at the BSc, MSc and PhD levels and the Jiangsu Outstanding Graduate award. My 2025 Science Advances paper on fusuline foraminifera was covered by Xinhua News Agency, EurekAlert! and People's Daily.
+I have been a visiting researcher at the University of Oxford (2023) and at Friedrich-Alexander-Universität Erlangen-Nürnberg (2024 to 2025). I have received the National Scholarship at the BSc, MSc and PhD levels and the Jiangsu Province Outstanding Graduate award. My 2025 Science Advances paper on fusuline foraminifera was covered by Xinhua News Agency, EurekAlert! and People's Daily.
 
-Outside the lab, I enjoy classical Chinese poetry, history and films, and I occasionally write poems and popular science articles. I love fieldwork, fossils, data analysis and visualisation.
+Outside the lab, I enjoy classical Chinese poetry, history and films, and I occasionally write poems and popular science articles. I love fieldwork, fossils, data analysis and visualization.
 
 Feel free to visit my [Google Scholar](https://scholar.google.com/citations?user=UG5Sx0UAAAAJ&hl=zh-CN) and [ResearchGate](https://www.researchgate.net/profile/Shuhan-Zhang-6) profiles, or contact me by e-mail (shzhang@nju.edu.cn).
 
@@ -35,7 +35,7 @@ Research Interests
 1. Paleobiogeography and paleoecology
 2. Macroevolutionary events on a high-resolution geological timescale
 3. Quantitative stratigraphy
-4. Data analysis methods in palaeobiology
+4. Data analysis methods in paleobiology
 
 Selected Projects
 ======
@@ -46,9 +46,9 @@ More projects can be found in the **Projects** section above.
 
 * Ecological simulation during the late Paleozoic icehouse-greenhouse climate transition, National Natural Science Foundation of China, Young Student Basic Research Program (PhD candidates), (423B2201), 2024.5-2025.12 (Principal Investigator)
 
-* Extreme Climates and biological responses during the Paleozoic-Mesozoic transition, National Natural Science Foundation of China, Major Program, (42293280), 2023.1-2027.12 (Participant)
+* Extreme Climates and Biological Responses during the Paleozoic-Mesozoic Transition, National Natural Science Foundation of China, Major Program, (42293280), 2023.1-2027.12 (Participant)
 
-* Establishing a numerical high-resolution geologic timeline, National Natural Science Foundation of China, Special Project, (42250104), 2023.1-2023.12 (Participant)
+* Establishing a numerical high-resolution geological timeline, National Natural Science Foundation of China, Special Project, (42250104), 2023.1-2023.12 (Participant)
 
 Selected Publications
 ======

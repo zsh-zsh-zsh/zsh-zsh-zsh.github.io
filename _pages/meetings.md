@@ -9,10 +9,10 @@ author_profile: true
 
 <section class="panel panel--jade panel--meet" id="meet-intl">
   <header class="panel__head">
-    <span class="panel__emblem"><img src="/assets/images/icons/meet-intl.svg" alt="" aria-hidden="true"></span>
+    <span class="panel__emblem"><img src="/assets/images/icons/meet-intl.svg" width="44" height="44" alt="" aria-hidden="true"></span>
     <div class="panel__head-text">
       <span class="panel__kicker">Meetings · 01</span>
-      <h2 class="panel__title">International meeting</h2>
+      <h2 class="panel__title">International conferences</h2>
     </div>
     <span class="panel__count">5 场</span>
   </header>
@@ -48,8 +48,8 @@ author_profile: true
     <li class="talk-item">
       <span class="talk-year">2024</span>
       <div class="talk-main">
-        <p class="talk-title"><a href="https://sites.lsa.umich.edu/napc2024/">Construct a high-resolution geological timeline through the Devonian to Triassic</a></p>
-        <p class="talk-meta"><strong>Zhang, S.H.</strong>, et al. <span class="talk-dot">·</span> 12th North American Paleontological Convention 2024 <span class="talk-dot">·</span> Ann Arbor, United state</p>
+        <p class="talk-title"><a href="https://sites.lsa.umich.edu/napc2024/">Establishing a high-resolution geological timeline from the Devonian to the Triassic</a></p>
+        <p class="talk-meta"><strong>Zhang, S.H.</strong>, et al. <span class="talk-dot">·</span> 12th North American Paleontological Convention 2024 <span class="talk-dot">·</span> Ann Arbor, United States</p>
       </div>
     </li>
   </ol>
@@ -57,10 +57,10 @@ author_profile: true
 
 <section class="panel panel--copper panel--meet" id="meet-cn">
   <header class="panel__head">
-    <span class="panel__emblem"><img src="/assets/images/icons/meet-cn.svg" alt="" aria-hidden="true"></span>
+    <span class="panel__emblem"><img src="/assets/images/icons/meet-cn.svg" width="44" height="44" alt="" aria-hidden="true"></span>
     <div class="panel__head-text">
       <span class="panel__kicker">Meetings · 02</span>
-      <h2 class="panel__title">Chinese meeting</h2>
+      <h2 class="panel__title">Domestic conferences</h2>
     </div>
     <span class="panel__count">8 场</span>
   </header>

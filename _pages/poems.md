@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "写诗填词 Chinese Poem"
+title: "写诗填词 Classical Chinese Poetry"
 permalink: /poems/
 author_profile: true
 ---
