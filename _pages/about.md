@@ -131,14 +131,14 @@ redirect_from:
       <article class="home-proj">
         <div class="home-proj__head">
           <h3 class="home-proj__title">Extreme Climates and Biological Responses during the Paleozoic-Mesozoic Transition</h3>
-          <span class="home-role home-role--contributor">Contributor (not listed in application)</span>
+          <span class="home-role home-role--contributor">Contributor</span>
         </div>
         <p class="home-proj__meta">National Natural Science Foundation of China · Major Program · <span class="home-proj__id">42293280</span> · 2023.1–2027.12</p>
       </article>
       <article class="home-proj">
         <div class="home-proj__head">
           <h3 class="home-proj__title">Establishing a numerical high-resolution geological timeline</h3>
-          <span class="home-role home-role--contributor">Contributor (not listed in application)</span>
+          <span class="home-role home-role--contributor">Contributor</span>
         </div>
         <p class="home-proj__meta">National Natural Science Foundation of China · Special Project · <span class="home-proj__id">42250104</span> · 2023.1–2023.12</p>
       </article>
@@ -302,14 +302,14 @@ redirect_from:
       <article class="home-proj">
         <div class="home-proj__head">
           <h3 class="home-proj__title">古生代-中生代重大转折期极端气候与生物响应</h3>
-          <span class="home-role home-role--contributor">参与工作（未列入申请）</span>
+          <span class="home-role home-role--contributor">参与工作</span>
         </div>
         <p class="home-proj__meta">国家自然科学基金委员会 · 重大项目 · <span class="home-proj__id">42293280</span> · 2023.1—2027.12</p>
       </article>
       <article class="home-proj">
         <div class="home-proj__head">
           <h3 class="home-proj__title">建立全球统一的高精度地质时间轴</h3>
-          <span class="home-role home-role--contributor">参与工作（未列入申请）</span>
+          <span class="home-role home-role--contributor">参与工作</span>
         </div>
         <p class="home-proj__meta">国家自然科学基金委员会 · 专项项目 · <span class="home-proj__id">42250104</span> · 2023.1—2023.12</p>
       </article>

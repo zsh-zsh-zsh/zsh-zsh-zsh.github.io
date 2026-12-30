@@ -116,7 +116,7 @@ author_profile: true
           <p class="proj-title">Extreme Climates and Biological Responses during the Paleozoic-Mesozoic Transition</p>
           <p class="proj-zh">古生代-中生代重大转折期极端气候与生物响应</p>
           <p class="proj-funding">National Natural Science Foundation of China</p>
-          <div class="proj-meta"><span class="tag tag--role tag--role-join" title="Contributor (not listed in application)">参与工作（未列入申请）</span> <span class="tag tag--id">42293280</span> <span class="tag">2023.1-2027.12</span> <span class="tag">自然基金委</span> <span class="tag">重大项目</span></div>
+          <div class="proj-meta"><span class="tag tag--role tag--role-join" title="Contributor (not listed in application)">参与工作</span> <span class="tag tag--id">42293280</span> <span class="tag">2023.1-2027.12</span> <span class="tag">自然基金委</span> <span class="tag">重大项目</span></div>
         </div>
       </div>
       <div class="proj-children">
@@ -126,7 +126,7 @@ author_profile: true
           <p class="proj-title">Changing patterns of the high-resolution global biodiversity from Carboniferous to Triassic</p>
           <p class="proj-zh">石炭纪—三叠纪高分辨率全球生物多样性演变</p>
           <p class="proj-funding">National Natural Science Foundation of China</p>
-          <div class="proj-meta"><span class="tag tag--role tag--role-join" title="Contributor (not listed in application)">参与工作（未列入申请）</span> <span class="tag">2023.1-2027.12</span> <span class="tag">课题一</span></div>
+          <div class="proj-meta"><span class="tag tag--role tag--role-join" title="Contributor (not listed in application)">参与工作</span> <span class="tag">2023.1-2027.12</span> <span class="tag">课题一</span></div>
         </div>
       </div>
       <div class="proj-item proj-item--child">
@@ -135,7 +135,7 @@ author_profile: true
           <p class="proj-title">Understanding the causes and consequences of extreme climate events from the Carboniferous to Triassic through models</p>
           <p class="proj-zh">石炭纪–三叠纪极端气候事件及其综合模拟</p>
           <p class="proj-funding">National Natural Science Foundation of China</p>
-          <div class="proj-meta"><span class="tag tag--role tag--role-join" title="Contributor (not listed in application)">参与工作（未列入申请）</span> <span class="tag">2023.1-2027.12</span> <span class="tag">课题四</span></div>
+          <div class="proj-meta"><span class="tag tag--role tag--role-join" title="Contributor (not listed in application)">参与工作</span> <span class="tag">2023.1-2027.12</span> <span class="tag">课题四</span></div>
         </div>
       </div>
       </div>
@@ -147,7 +147,7 @@ author_profile: true
           <p class="proj-title">Establishing a numerical high-resolution geological timeline</p>
           <p class="proj-zh">建立全球统一的高精度地质时间轴</p>
           <p class="proj-funding">National Natural Science Foundation of China</p>
-          <div class="proj-meta"><span class="tag tag--role tag--role-join" title="Contributor (not listed in application)">参与工作（未列入申请）</span> <span class="tag tag--id">42250104</span> <span class="tag">2023.1-2023.12</span> <span class="tag">自然基金委</span> <span class="tag">专项项目</span> <a class="chip chip--popsci" href="https://zsh-zsh-zsh.github.io/projects/timeline2023/"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">科普网页</a></div>
+          <div class="proj-meta"><span class="tag tag--role tag--role-join" title="Contributor (not listed in application)">参与工作</span> <span class="tag tag--id">42250104</span> <span class="tag">2023.1-2023.12</span> <span class="tag">自然基金委</span> <span class="tag">专项项目</span> <a class="chip chip--popsci" href="https://zsh-zsh-zsh.github.io/projects/timeline2023/"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">科普网页</a></div>
         </div>
       </div>
     </div>
@@ -158,7 +158,7 @@ author_profile: true
           <p class="proj-title">Biological and Environmental Evolution of Tethys in Deep Time</p>
           <p class="proj-zh">深时特提斯生物与环境演变</p>
           <p class="proj-funding">The Second Tibetan Plateau Scientific Expedition and Research</p>
-          <div class="proj-meta"><span class="tag tag--role tag--role-join" title="Contributor (not listed in application)">参与工作（未列入申请）</span> <span class="tag tag--id">2019QZKK0706</span> <span class="tag">2019.11-2024.11</span> <span class="tag">科技部</span> <span class="tag">第二次青藏高原综合科学考察研究项目第七任务第六专题</span></div>
+          <div class="proj-meta"><span class="tag tag--role tag--role-join" title="Contributor (not listed in application)">参与工作</span> <span class="tag tag--id">2019QZKK0706</span> <span class="tag">2019.11-2024.11</span> <span class="tag">科技部</span> <span class="tag">第二次青藏高原综合科学考察研究项目第七任务第六专题</span></div>
         </div>
       </div>
     </div>
