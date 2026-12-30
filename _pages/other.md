@@ -186,7 +186,7 @@ author_profile: true
       <span class="panel__kicker">Other · 05</span>
       <h2 class="panel__title">Useful links <span class="panel__zh">相关链接</span></h2>
     </div>
-    <span class="panel__count">8 个</span>
+    <span class="panel__count">11 个</span>
   </header>
   <ul class="fav-list">
     <li class="fav-item">
@@ -235,11 +235,38 @@ author_profile: true
       </a>
     </li>
     <li class="fav-item">
+      <a class="fav-link" href="https://www.geobiodiversity.com/home">
+        <span class="item-icon"><img src="/assets/images/icons/mini-link.svg" width="20" height="20" alt="" aria-hidden="true"></span>
+        <span class="fav-text">
+          <span class="fav-name">Geobiodiversity Database (GBDB)</span>
+          <span class="fav-host">geobiodiversity.com</span>
+        </span>
+      </a>
+    </li>
+    <li class="fav-item">
+      <a class="fav-link" href="https://macrostrat.org/">
+        <span class="item-icon"><img src="/assets/images/icons/mini-link.svg" width="20" height="20" alt="" aria-hidden="true"></span>
+        <span class="fav-text">
+          <span class="fav-name">Macrostrat</span>
+          <span class="fav-host">macrostrat.org</span>
+        </span>
+      </a>
+    </li>
+    <li class="fav-item">
       <a class="fav-link" href="https://onestratigraphy.ddeworld.org/">
         <span class="item-icon"><img src="/assets/images/icons/mini-link.svg" width="20" height="20" alt="" aria-hidden="true"></span>
         <span class="fav-text">
           <span class="fav-name">OneStratigraphy database</span>
           <span class="fav-host">onestratigraphy.ddeworld.org</span>
+        </span>
+      </a>
+    </li>
+    <li class="fav-item">
+      <a class="fav-link" href="https://development.treatise.geolex.org/index.php">
+        <span class="item-icon"><img src="/assets/images/icons/mini-link.svg" width="20" height="20" alt="" aria-hidden="true"></span>
+        <span class="fav-text">
+          <span class="fav-name">Treatise on Invertebrate Paleontology — Fossil Search</span>
+          <span class="fav-host">development.treatise.geolex.org</span>
         </span>
       </a>
     </li>

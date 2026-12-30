@@ -16,7 +16,7 @@ author_profile: true
     <span class="panel__emblem"><img src="/assets/images/icons/pub-quant.svg" width="44" height="44" alt="" aria-hidden="true"></span>
     <div class="panel__head-text">
       <span class="panel__kicker">Publications · 01</span>
-      <h2 class="panel__title">Quantitative stratigraphy and geological timeline</h2>
+      <h2 class="panel__title">Paleobiodiversity and geological timeline</h2>
     </div>
     <span class="panel__count">8 条</span>
   </header>
@@ -24,19 +24,19 @@ author_profile: true
         <li class="pub-item">
           <div class="pub-main">
             <p class="pub-cite"><a href="https://www.science.org/doi/10.1126/sciadv.adv2549"><strong>Zhang, S.H.</strong>, Zhao, Y. Y., Shi, Y. K.*, Fang, Q., Wang, X. D., Fan, J. X., Zhang, Y. C., Yuan, D. X., Wang, Y., Zhang, F. F., Wu, H. C., Erwin, D. H., Marshall, C. R., and Shen, S. Z.*, 2025, Global cooling drove diversification and warming caused extinction among Carboniferous-Permian fusuline foraminifera: Science Advances, 11: eadv2549.</a></p>
-            <div class="pub-meta"><span class="pub-note">(全球䗴类有孔虫多样性与环境变化)</span> <a class="chip chip--popsci" href="/files/popsci/fusuline_2025_sciadv.html"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">中文科普</a> <a class="chip chip--news" href="https://paper.people.com.cn/rmrbhwb/pc/content/202507/08/content_30085561.html"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">报道 1</a> <a class="chip chip--news" href="https://app.gmdaily.cn/as/opened/n/b55830f03aa1499a9dcad172af0f3079"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">报道 2</a> <a class="chip chip--news" href="https://mp.weixin.qq.com/s/YKqq199ctOHUJAKLjn1f8A"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">报道 3</a> <a class="chip chip--news" href="https://mp.weixin.qq.com/s/AKJeg73xB25Unol7ZZp2kA?scene=1"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">报道 4</a> <a class="chip chip--news" href="https://www.eurekalert.org/news-releases/1087934"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">报道 5</a></div>
+            <div class="pub-meta"><a class="chip chip--news" href="https://paper.people.com.cn/rmrbhwb/pc/content/202507/08/content_30085561.html"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">Coverage 1</a> <a class="chip chip--news" href="https://app.gmdaily.cn/as/opened/n/b55830f03aa1499a9dcad172af0f3079"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">Coverage 2</a> <a class="chip chip--news" href="https://mp.weixin.qq.com/s/YKqq199ctOHUJAKLjn1f8A"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">Coverage 3</a> <a class="chip chip--news" href="https://mp.weixin.qq.com/s/AKJeg73xB25Unol7ZZp2kA?scene=1"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">Coverage 4</a> <a class="chip chip--news" href="https://www.eurekalert.org/news-releases/1087934"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">Coverage 5</a> <a class="chip chip--popsci" href="/files/popsci/fusuline_2025_sciadv.html"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">中文科普</a></div>
           </div>
         </li>
         <li class="pub-item">
           <div class="pub-main">
             <p class="pub-cite"><a href="https://www.sciencedirect.com/science/article/pii/S0031018221001462?dgcid=raven_sd_via_email"><strong>Zhang, S.H.*</strong>, Fan, J.X., Morgan, C.A., Henderson, C.M. and Shen, S.Z.*, 2021. Quantifying the middle-late Cambrian trilobite diversity pattern in South China. Palaeogeography Palaeoclimatology Palaeoecology, 570: 110361.</a></p>
-            <div class="pub-meta"><span class="pub-note">(中晚寒武华南三叶虫多样性)</span> <a class="chip chip--popsci" href="/files/popsci/cambrian_trilobite_2021.html"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">中文科普</a></div>
+            <div class="pub-meta"><a class="chip chip--popsci" href="/files/popsci/cambrian_trilobite_2021.html"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">中文科普</a></div>
           </div>
         </li>
         <li class="pub-item">
           <div class="pub-main">
             <p class="pub-cite"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0031018224004917?via%3Dihub"><strong>Zhang, S.H.*</strong>, Yuan, D.X. and Shen, S.Z., 2024. Global correlation of the Guadalupian–Lopingian transition and associated events using a quantitative conodont-based biostratigraphic scheme. Palaeogeography, Palaeoclimatology, Palaeoecology, 655: 112502.</a></p>
-            <div class="pub-meta"><span class="pub-note">(中晚二叠全球牙形化石带）</span> <a class="chip chip--popsci" href="/files/popsci/conodont_glb_2024.html"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">中文科普</a></div>
+            <div class="pub-meta"><a class="chip chip--popsci" href="/files/popsci/conodont_glb_2024.html"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">中文科普</a></div>
           </div>
         </li>
   </ol>
@@ -83,25 +83,25 @@ author_profile: true
         <li class="pub-item">
           <div class="pub-main">
             <p class="pub-cite"><a href="https://www.sciencedirect.com/science/article/pii/S0031018226002531?dgcid=author"><strong>Zhang, S.H.*</strong> and Shen, S.Z., 2026. Latitudinal taxonomic shifts over the past 500 million years and their relationship to continental configuration. Palaeogeography, Palaeoclimatology, Palaeoecology, 692: 113790.</a></p>
-            <div class="pub-meta"><span class="pub-note">(显生宙生物纬向迁移模式和板块运动的关系)</span> <a class="chip chip--popsci" href="/files/popsci/latitudinal_shift_2026.html"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">中文科普</a></div>
+            <div class="pub-meta"><a class="chip chip--popsci" href="/files/popsci/latitudinal_shift_2026.html"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">中文科普</a></div>
           </div>
         </li>
         <li class="pub-item">
           <div class="pub-main">
             <p class="pub-cite"><a href="https://pubs.geoscienceworld.org/gsa/geology/article/50/10/1166/615406/Latitudinal-diversity-gradient-dynamics-during"><strong>Zhang, S.H.*</strong>, Shen, S.Z. and Erwin, D.H., 2022a. Latitudinal diversity gradient dynamics during Carboniferous to Triassic icehouse and greenhouse climates. Geology, 50(10): 1166-1171.</a></p>
-            <div class="pub-meta"><span class="pub-note">(石炭纪至三叠纪海洋无脊椎动物纬向多样性梯度)</span> <a class="chip chip--popsci" href="/files/popsci/geology_2022_ldg.html"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">中文科普</a> <a class="chip chip--news" href="https://mp.weixin.qq.com/s?__biz=MzIwMzgzNzMyNg==&amp;mid=2247560203&amp;idx=5&amp;sn=ebb02f41c4868c306405b259b5950525&amp;chksm=96caf6eaa1bd7ffc5af04aed034fad1eaa3005609c35df5b1b7fe80553dde3e09759187aa4de&amp;mpshare=1&amp;scene=23&amp;srcid=0723yzqujNsV8SP4HUAqzzqj&amp;sharer_sharetime=1658587654512&amp;sharer_shareid=f082d3452aa57b7bd69abfc17a9f6f92#rd"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">报道 1</a> <a class="chip chip--news" href="https://es.nju.edu.cn/e5/07/c22449a582919/page.htm"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">报道 2</a> <a class="chip chip--news" href="https://mp.weixin.qq.com/s?__biz=MzUzMTg1NDc5Nw==&amp;mid=2247510966&amp;idx=1&amp;sn=6ffb8d17af8696fb98d07693d086752b&amp;chksm=fabecf14cdc9460270f23883e8e23ef9e93843f690fc9c3a64bf9a047b12acab9f02cfba5e3a&amp;mpshare=1&amp;scene=23&amp;srcid=07240vWS0yp4e40ymjqq951e&amp;sharer_sharetime=1658620037802&amp;sharer_shareid=f082d3452aa57b7bd69abfc17a9f6f92#rd"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">报道 3</a></div>
+            <div class="pub-meta"><a class="chip chip--news" href="https://mp.weixin.qq.com/s?__biz=MzIwMzgzNzMyNg==&amp;mid=2247560203&amp;idx=5&amp;sn=ebb02f41c4868c306405b259b5950525&amp;chksm=96caf6eaa1bd7ffc5af04aed034fad1eaa3005609c35df5b1b7fe80553dde3e09759187aa4de&amp;mpshare=1&amp;scene=23&amp;srcid=0723yzqujNsV8SP4HUAqzzqj&amp;sharer_sharetime=1658587654512&amp;sharer_shareid=f082d3452aa57b7bd69abfc17a9f6f92#rd"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">Coverage 1</a> <a class="chip chip--news" href="https://es.nju.edu.cn/e5/07/c22449a582919/page.htm"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">Coverage 2</a> <a class="chip chip--news" href="https://mp.weixin.qq.com/s?__biz=MzUzMTg1NDc5Nw==&amp;mid=2247510966&amp;idx=1&amp;sn=6ffb8d17af8696fb98d07693d086752b&amp;chksm=fabecf14cdc9460270f23883e8e23ef9e93843f690fc9c3a64bf9a047b12acab9f02cfba5e3a&amp;mpshare=1&amp;scene=23&amp;srcid=07240vWS0yp4e40ymjqq951e&amp;sharer_sharetime=1658620037802&amp;sharer_shareid=f082d3452aa57b7bd69abfc17a9f6f92#rd"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">Coverage 3</a> <a class="chip chip--popsci" href="/files/popsci/geology_2022_ldg.html"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">中文科普</a></div>
           </div>
         </li>
         <li class="pub-item">
           <div class="pub-main">
             <p class="pub-cite"><a href="https://www.sciencedirect.com/science/article/pii/S0921818122001667?via%3Dihub"><strong>Zhang, S.H.*</strong>, Shen, S.Z. and Erwin, D.H., 2022b. Two cosmopolitanism events driven by different extreme paleoclimate regimes. Global and Planetary Change, 216.103899.</a></p>
-            <div class="pub-meta"><span class="pub-note">(石炭纪至三叠纪两次海洋无脊椎动物生物地理均一化事件)</span> <a class="chip chip--popsci" href="/files/popsci/gpc_2022_cosmopolitanism.html"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">中文科普</a></div>
+            <div class="pub-meta"><a class="chip chip--popsci" href="/files/popsci/gpc_2022_cosmopolitanism.html"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">中文科普</a></div>
           </div>
         </li>
         <li class="pub-item">
           <div class="pub-main">
             <p class="pub-cite"><a href="https://doi.org/10.1360/TB-2024-0152"><strong>张书涵</strong>, 沈树忠*, 王向东, 张华, 樊隽轩, 重建深时地球生物多样性时空分布模式的思考,  科学通报, 2024, 69: 3252–3267. (Zhang S.H., Shen S.Z., Wang X.D., et al. A perspective on reconstructing the spatial and temporal patterns of Earth′s biodiversity in deep time (in Chinese). Chin Sci Bull, 2024, 69: 3252–3267)</a></p>
-            <div class="pub-meta"><span class="pub-note">(深时生物多样性重建综述)</span> <a class="chip chip--popsci" href="/files/popsci/deep_time_review_2024.html"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">中文科普</a> <a class="chip chip--news" href="https://mp.weixin.qq.com/s/_ksDuL1CORMslwlOZ0jZ1A"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">报道 1</a></div>
+            <div class="pub-meta"><a class="chip chip--news" href="https://mp.weixin.qq.com/s/_ksDuL1CORMslwlOZ0jZ1A"><img src="/assets/images/icons/mini-news.svg" width="15" height="15" alt="" aria-hidden="true">Coverage 1</a> <a class="chip chip--popsci" href="/files/popsci/deep_time_review_2024.html"><img src="/assets/images/icons/mini-book.svg" width="15" height="15" alt="" aria-hidden="true">中文科普</a></div>
           </div>
         </li>
   </ol>

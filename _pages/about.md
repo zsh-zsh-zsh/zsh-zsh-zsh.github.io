@@ -66,6 +66,40 @@ Academic Footprints
 
 [View the interactive "Academic Footprints" map →](/footprints/)
 
+<div class="panel panel--sky home-links">
+  <header class="panel__head">
+    <span class="panel__emblem"><img src="/assets/images/icons/other-links.svg" width="44" height="44" alt="" aria-hidden="true"></span>
+    <div class="panel__head-text">
+      <span class="panel__kicker">Quick access</span>
+      <h2 class="panel__title">Useful links <span class="panel__zh">相关链接</span></h2>
+    </div>
+    <a class="home-links__all" href="/other/#links">All links →</a>
+  </header>
+  <div class="home-links__grid">
+    <a class="home-link" href="https://www.geobiodiversity.com/home">
+      <span class="item-icon"><img src="/assets/images/icons/mini-link.svg" width="20" height="20" alt="" aria-hidden="true"></span>
+      <span class="home-link__body">
+        <span class="home-link__name">Geobiodiversity Database (GBDB)</span>
+        <span class="home-link__host">geobiodiversity.com</span>
+      </span>
+    </a>
+    <a class="home-link" href="https://macrostrat.org/">
+      <span class="item-icon"><img src="/assets/images/icons/mini-link.svg" width="20" height="20" alt="" aria-hidden="true"></span>
+      <span class="home-link__body">
+        <span class="home-link__name">Macrostrat</span>
+        <span class="home-link__host">macrostrat.org</span>
+      </span>
+    </a>
+    <a class="home-link" href="https://development.treatise.geolex.org/index.php">
+      <span class="item-icon"><img src="/assets/images/icons/mini-link.svg" width="20" height="20" alt="" aria-hidden="true"></span>
+      <span class="home-link__body">
+        <span class="home-link__name">Treatise on Invertebrate Paleontology — Fossil Search</span>
+        <span class="home-link__host">development.treatise.geolex.org</span>
+      </span>
+    </a>
+  </div>
+</div>
+
 </div>
 
 <div class="lang-zh" markdown="1">
@@ -116,5 +150,39 @@ Hi~我是**张书涵**，南京大学地球科学与工程学院古生物学与�
 ======
 
 [点击查看互动版“学术足迹”地图 →](/footprints/)
+
+<div class="panel panel--sky home-links">
+  <header class="panel__head">
+    <span class="panel__emblem"><img src="/assets/images/icons/other-links.svg" width="44" height="44" alt="" aria-hidden="true"></span>
+    <div class="panel__head-text">
+      <span class="panel__kicker">快速入口</span>
+      <h2 class="panel__title">常用资源 <span class="panel__zh">Useful links</span></h2>
+    </div>
+    <a class="home-links__all" href="/other/#links">全部链接 →</a>
+  </header>
+  <div class="home-links__grid">
+    <a class="home-link" href="https://www.geobiodiversity.com/home">
+      <span class="item-icon"><img src="/assets/images/icons/mini-link.svg" width="20" height="20" alt="" aria-hidden="true"></span>
+      <span class="home-link__body">
+        <span class="home-link__name">Geobiodiversity Database (GBDB)</span>
+        <span class="home-link__host">geobiodiversity.com</span>
+      </span>
+    </a>
+    <a class="home-link" href="https://macrostrat.org/">
+      <span class="item-icon"><img src="/assets/images/icons/mini-link.svg" width="20" height="20" alt="" aria-hidden="true"></span>
+      <span class="home-link__body">
+        <span class="home-link__name">Macrostrat</span>
+        <span class="home-link__host">macrostrat.org</span>
+      </span>
+    </a>
+    <a class="home-link" href="https://development.treatise.geolex.org/index.php">
+      <span class="item-icon"><img src="/assets/images/icons/mini-link.svg" width="20" height="20" alt="" aria-hidden="true"></span>
+      <span class="home-link__body">
+        <span class="home-link__name">Treatise on Invertebrate Paleontology — Fossil Search</span>
+        <span class="home-link__host">development.treatise.geolex.org</span>
+      </span>
+    </a>
+  </div>
+</div>
 
 </div>
